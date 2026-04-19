@@ -1,0 +1,616 @@
+id_key,GOVERNORATE,DISTRICT,SUB-DISTRICT,COMUNITIES,NAME,AGE,GENDER,TYPEOFPERSON,EDUCATION,TYPEOF FAMILIS,MALE0-4,FEMALE0-4,MALE5-11,FEMALE5-11,MALE12-17,FEMALE12-17,MALE18-59,FEMALE18-59,MALE60+,FEMALE60+
+FA01,Aleppo,Jarablus,Jarablus,Jarablus,1,58,Male,Head of Family,University,IDPs,0,5,6,2,4,7,8,5,3,1
+FA02,Aleppo,Jarablus,Jarablus,Jarablus,2,53,Male,Head of Family,Primary,IDPs,2,0,5,2,3,7,7,5,3,5
+FA03,Aleppo,Jarablus,Jarablus,Jarablus,3,42,Male,Head of Family,Uneducated,IDPs,5,0,2,1,4,4,6,5,5,8
+FA04,Aleppo,Jarablus,Jarablus,Jarablus,4,31,Female,Head of Family,Uneducated,IDPs,4,3,0,2,6,7,1,4,0,0
+FA05,Aleppo,Jarablus,Jarablus,Jarablus,5,62,Male,Member of Family,Uneducated,IDPs,8,0,4,8,1,6,2,1,3,3
+FA06,Aleppo,Jarablus,Jarablus,Jarablus,6,25,Female,Member of Family,Uneducated,IDPs,4,5,2,5,5,1,6,0,8,6
+FA07,Aleppo,Jarablus,Jarablus,Jarablus,7,38,Male,Head of Family,Primary,IDPs,7,2,7,1,2,0,1,7,7,4
+FA08,Aleppo,Jarablus,Jarablus,Jarablus,8,33,Male,Head of Family,Preparatory,IDPs,0,4,0,3,2,8,1,0,0,4
+FA09,Aleppo,Jarablus,Jarablus,Jarablus,9,27,Male,Head of Family,Primary,IDPs,1,3,5,6,0,4,6,4,0,0
+FA10,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,10,58,Male,Head of Family,Primary,IDPs,2,1,1,1,1,8,8,7,8,4
+FA11,Aleppo,Jarablus,Jarablus,Jarablus,11,45,Male,Head of Family,Primary,IDPs,5,2,6,7,7,3,7,3,1,7
+FA12,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,12,40,Female,Head of Family,Primary,IDPs,2,1,3,6,5,1,5,1,8,7
+FA13,Aleppo,Jarablus,Jarablus,Jarablus,13,40,Male,Head of Family,Primary,IDPs,6,2,1,7,5,5,0,1,2,8
+FA14,Aleppo,Jarablus,Jarablus,Jarablus,14,36,Male,Head of Family,Primary,IDPs,5,0,5,1,3,4,0,0,4,5
+FA15,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,15,24,Male,Head of Family,University,IDPs,8,8,6,8,0,6,7,1,4,3
+FA16,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,16,23,Male,Head of Family,Preparatory,IDPs,3,0,1,2,5,0,7,0,4,6
+FA17,Aleppo,Jarablus,Jarablus,Jarablus,17,69,Male,Head of Family,Uneducated,IDPs,4,0,8,8,6,1,6,5,1,2
+FA18,Aleppo,Jarablus,Jarablus,Jarablus,18,39,Male,Head of Family,Preparatory,IDPs,5,0,6,2,7,4,5,3,1,7
+FA19,Aleppo,Jarablus,Jarablus,Jarablus,19,30,Male,Head of Family,Preparatory,IDPs,4,4,3,5,0,3,1,1,5,4
+FA20,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,20,53,Female,Head of Family,Uneducated,IDPs,7,2,6,4,1,5,6,8,3,7
+FA21,Aleppo,Jarablus,Jarablus,Jarablus,21,68,Male,Head of Family,Primary,IDPs,7,0,6,3,1,6,7,2,7,3
+FA22,Aleppo,Jarablus,Jarablus,Jarablus,22,63,Male,Head of Family,University,IDPs,7,0,2,0,2,3,6,6,0,6
+FA23,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,23,24,Male,Head of Family,Preparatory,IDPs,4,0,5,0,0,7,0,6,8,2
+FA24,Idleb,Al Ma'ra,Heish,Kafrsajna,24,27,Female,Head of Family,Preparatory,IDPs,4,1,1,1,0,0,6,5,6,0
+FA25,Aleppo,Jarablus,Jarablus,Jarablus,25,60,Male,Head of Family,Uneducated,IDPs,6,1,2,8,7,5,3,0,4,5
+FA26,Idleb,Al Ma'ra,Heish,Kafrsajna,26,54,Male,Head of Family,Primary,IDPs,3,1,1,5,0,4,7,3,5,2
+FA27,Idleb,Al Ma'ra,Heish,Kafrsajna,27,40,Male,Head of Family,Uneducated,IDPs,1,7,6,7,6,0,5,5,2,2
+FA28,Idleb,Al Ma'ra,Heish,Kafrsajna,28,36,Male,Head of Family,Primary,IDPs,4,6,3,5,7,5,5,4,1,1
+FA29,Aleppo,Jarablus,Jarablus,Jarablus,29,43,Male,Head of Family,Primary,IDPs,5,3,2,0,4,1,3,4,8,1
+FA30,Idleb,Al Ma'ra,Heish,Kafrsajna,30,62,Male,Head of Family,Primary,IDPs,4,0,2,0,0,1,5,4,6,0
+FA31,Aleppo,Jarablus,Jarablus,Jarablus,31,60,Male,Head of Family,Uneducated,IDPs,6,2,6,7,5,6,1,5,6,5
+FA32,Aleppo,Jarablus,Jarablus,Jarablus,32,73,Male,Head of Family,Uneducated,IDPs,4,2,8,2,4,5,1,0,5,6
+FA33,Idleb,Al Ma'ra,Heish,Kafrsajna,33,53,Male,Head of Family,Primary,IDPs,8,1,8,6,8,5,8,5,1,6
+FA34,Aleppo,Jarablus,Jarablus,Jarablus,34,40,Male,Head of Family,Preparatory,IDPs,1,4,7,8,7,3,1,7,8,1
+FA35,Idleb,Al Ma'ra,Heish,Kafrsajna,35,24,Male,Head of Family,Primary,IDPs,2,4,6,6,7,2,4,0,1,4
+FA36,Idleb,Al Ma'ra,Heish,Kafrsajna,36,45,Male,Head of Family,Primary,IDPs,7,1,7,0,7,3,4,5,0,8
+FA37,Aleppo,Jarablus,Jarablus,Jarablus,37,69,Male,Head of Family,Uneducated,IDPs,2,8,3,1,4,6,0,1,6,3
+FA38,Idleb,Al Ma'ra,Heish,Kafrsajna,38,62,Male,Head of Family,Primary,IDPs,8,8,8,8,7,6,5,7,3,0
+FA39,Idleb,Al Ma'ra,Heish,Kafrsajna,39,32,Female,Head of Family,Primary,IDPs,8,4,7,4,2,4,1,8,1,1
+FA40,Idleb,Al Ma'ra,Heish,Kafrsajna,40,45,Male,Head of Family,Primary,IDPs,4,7,2,4,5,6,6,6,6,5
+FA41,Aleppo,Jarablus,Jarablus,Jarablus,41,25,Male,Member of Family,Preparatory,IDPs,0,0,0,8,4,1,2,6,5,1
+FA42,Aleppo,Jarablus,Jarablus,Jarablus,42,60,Female,Head of Family,Primary,IDPs,1,6,5,1,0,6,5,3,7,0
+FA43,Aleppo,Jarablus,Jarablus,Jarablus,43,48,Male,Head of Family,Primary,IDPs,6,8,4,8,1,8,5,3,2,0
+FA44,Idleb,Al Ma'ra,Heish,Babuline,44,41,Male,Head of Family,Primary,IDPs,8,0,5,4,6,7,3,5,5,4
+FA45,Aleppo,Jarablus,Jarablus,Jarablus,45,47,Male,Head of Family,Primary,IDPs,4,0,7,4,2,1,7,6,1,1
+FA46,Aleppo,Jarablus,Jarablus,Jarablus,46,38,Male,Head of Family,Preparatory,IDPs,0,8,4,4,5,1,4,1,2,3
+FA47,Idleb,Al Ma'ra,Heish,Babuline,47,36,Female,Head of Family,Primary,IDPs,7,2,6,2,4,6,2,7,0,2
+FA48,Aleppo,Jarablus,Jarablus,Jarablus,48,22,Male,Member of Family,Uneducated,IDPs,6,4,2,6,6,6,6,2,6,6
+FA49,Idleb,Al Ma'ra,Heish,Babuline,49,63,Male,Head of Family,Primary,IDPs,1,8,4,8,1,0,2,7,8,7
+FA50,Idleb,Al Ma'ra,Heish,Babuline,50,51,Female,Head of Family,Primary,IDPs,2,4,1,3,7,2,5,1,2,6
+FA51,Idleb,Al Ma'ra,Heish,Babuline,51,55,Male,Head of Family,Primary,IDPs,0,4,0,5,3,5,8,0,1,2
+FA52,Idleb,Al Ma'ra,Heish,Babuline,52,68,Male,Head of Family,Uneducated,IDPs,4,2,7,5,2,0,2,2,3,7
+FA53,Aleppo,Jarablus,Jarablus,Jarablus,53,38,Female,Head of Family,Primary,IDPs,0,1,2,3,7,0,2,6,6,8
+FA54,Aleppo,Jarablus,Jarablus,Jarablus,54,53,Female,Head of Family,Uneducated,IDPs,3,6,3,7,4,0,0,1,0,6
+FA55,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,55,36,Female,Head of Family,Primary,IDPs,5,8,5,7,8,0,2,6,4,1
+FA56,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,56,39,Female,Head of Family,Uneducated,IDPs,8,8,8,2,8,8,4,8,3,2
+FA57,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,57,38,Male,Head of Family,Preparatory,IDPs,5,0,8,7,7,7,7,1,5,4
+FA58,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,58,32,Male,Head of Family,University,IDPs,6,7,8,2,7,4,1,6,4,6
+FA59,Aleppo,Jarablus,Jarablus,Jarablus,59,27,Male,Head of Family,Preparatory,IDPs,0,1,5,1,1,0,0,8,0,2
+FA60,Aleppo,Jarablus,Jarablus,Jarablus,60,30,Male,Head of Family,Primary,IDPs,1,5,4,5,2,4,5,8,6,1
+FA61,Idleb,Al Ma'ra,Heish,Babuline,61,31,Male,Head of Family,Primary,IDPs,5,1,6,7,0,8,1,7,1,2
+FA62,Aleppo,Jarablus,Jarablus,Jarablus,62,33,Male,Head of Family,Primary,IDPs,0,5,4,7,8,7,7,5,7,8
+FA63,Aleppo,Jarablus,Jarablus,Jarablus,63,31,Male,Head of Family,Preparatory,IDPs,5,6,4,2,5,8,8,6,2,2
+FA64,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,64,20,Female,Head of Family,Uneducated,IDPs,2,5,1,7,3,5,3,4,7,5
+FA65,Aleppo,Jarablus,Jarablus,Jarablus,65,40,Male,Head of Family,Preparatory,IDPs,5,3,7,1,1,3,6,0,8,2
+FA66,Idleb,Al Ma'ra,Heish,Kafrsajna,66,41,Male,Head of Family,Primary,IDPs,3,7,8,8,3,5,8,0,2,0
+FA67,Aleppo,Jarablus,Jarablus,Jarablus,67,38,Male,Head of Family,Primary,IDPs,3,5,3,6,4,2,8,5,5,6
+FA68,Idleb,Al Ma'ra,Heish,Babuline,68,38,Male,Head of Family,Primary,IDPs,8,5,0,8,5,6,4,8,3,0
+FA69,Aleppo,Jarablus,Jarablus,Jarablus,69,51,Male,Head of Family,Uneducated,IDPs,7,0,0,5,5,0,1,2,0,5
+FA70,Aleppo,Jarablus,Jarablus,Jarablus,70,28,Male,Head of Family,Preparatory,IDPs,5,6,3,3,0,4,2,0,1,8
+FA71,Aleppo,Jarablus,Jarablus,Jarablus,71,33,Male,Head of Family,University,IDPs,8,8,1,8,0,4,1,5,7,2
+FA72,Idleb,Al Ma'ra,Heish,Kafrsajna,72,39,Male,Head of Family,Preparatory,IDPs,3,2,7,8,1,7,4,1,6,8
+FA73,Idleb,Al Ma'ra,Heish,Kafrsajna,73,41,Female,Head of Family,Primary,IDPs,3,3,7,3,8,4,0,4,0,8
+FA74,Idleb,Al Ma'ra,Heish,Kafrsajna,74,26,Male,Head of Family,Primary,IDPs,7,2,2,6,3,2,8,8,0,2
+FA75,Idleb,Al Ma'ra,Heish,Kafrsajna,75,45,Male,Head of Family,Primary,IDPs,6,8,5,3,6,2,4,0,4,7
+FA76,Aleppo,Jarablus,Jarablus,Jarablus,76,30,Male,Head of Family,Uneducated,IDPs,6,1,5,4,5,4,8,6,1,2
+FA77,Aleppo,Jarablus,Jarablus,Jarablus,77,39,Male,Head of Family,University,IDPs,1,1,2,1,2,6,5,4,5,5
+FA78,Aleppo,Jarablus,Jarablus,Jarablus,78,31,Male,Head of Family,Preparatory,IDPs,4,2,8,1,2,7,6,7,8,4
+FA79,Aleppo,Jarablus,Jarablus,Jarablus,79,23,Male,Head of Family,Primary,IDPs,3,0,7,0,8,7,6,0,8,2
+FA80,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,80,29,Female,Head of Family,Preparatory,IDPs,6,5,4,5,7,1,2,8,3,2
+FA81,Aleppo,Jarablus,Jarablus,Jarablus,81,40,Male,Head of Family,Preparatory,IDPs,6,2,1,1,2,8,6,8,7,5
+FA82,Aleppo,Jarablus,Jarablus,Jarablus,82,50,Male,Head of Family,Uneducated,IDPs,7,3,5,8,8,3,8,2,5,1
+FA83,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,83,36,Male,Head of Family,Preparatory,IDPs,6,6,6,4,8,8,6,1,8,4
+FA84,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,84,28,Female,Head of Family,Uneducated,IDPs,7,3,2,1,6,0,8,5,7,3
+FA85,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,85,25,Female,Head of Family,Primary,IDPs,7,7,7,8,7,3,1,0,0,0
+FA86,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,86,25,Male,Head of Family,Preparatory,IDPs,1,8,8,7,4,3,3,8,7,4
+FA87,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,87,30,Female,Head of Family,Uneducated,IDPs,1,5,0,6,3,4,3,0,7,2
+FA88,Idleb,Al Ma'ra,Heish,Kafrsajna,88,26,Male,Head of Family,Preparatory,IDPs,5,8,8,1,8,6,8,7,1,2
+FA89,Idleb,Al Ma'ra,Heish,Kafrsajna,89,24,Male,Head of Family,Primary,IDPs,8,6,4,4,1,2,1,7,8,8
+FA90,Idleb,Al Ma'ra,Heish,Kafrsajna,90,50,Male,Head of Family,Primary,IDPs,1,0,5,3,7,4,2,0,4,5
+FA91,Idleb,Al Ma'ra,Heish,Babuline,91,34,Male,Head of Family,Primary,IDPs,6,5,2,4,0,5,6,0,7,6
+FA92,Aleppo,Jarablus,Jarablus,Jarablus,92,33,Male,Head of Family,Preparatory,IDPs,5,1,5,4,7,1,5,8,8,1
+FA93,Aleppo,Jarablus,Jarablus,Jarablus,93,45,Male,Head of Family,Preparatory,IDPs,7,6,7,7,4,1,2,5,6,3
+FA94,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,94,25,Male,Head of Family,Uneducated,IDPs,5,3,2,7,7,8,6,5,2,2
+FA95,Idleb,Al Ma'ra,Heish,Babuline,95,32,Male,Head of Family,Primary,IDPs,3,2,0,2,1,0,2,8,4,2
+FA96,Aleppo,Jarablus,Jarablus,Jarablus,96,58,Male,Head of Family,Preparatory,IDPs,2,2,6,2,3,0,8,2,1,0
+FA97,Idleb,Al Ma'ra,Heish,Babuline,97,32,Male,Head of Family,Primary,IDPs,5,1,8,7,6,1,0,2,8,6
+FA98,Idleb,Al Ma'ra,Heish,Babuline,98,35,Male,Head of Family,Preparatory,IDPs,1,2,8,2,8,5,7,3,0,0
+FA99,Idleb,Al Ma'ra,Heish,Babuline,99,50,Male,Head of Family,Primary,IDPs,4,1,3,5,6,6,5,6,1,6
+FA100,Aleppo,Jarablus,Jarablus,Jarablus,100,52,Female,Head of Family,Primary,IDPs,4,1,4,5,8,7,2,0,3,6
+FA101,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,101,24,Male,Head of Family,Uneducated,IDPs,8,8,0,2,1,1,0,7,6,8
+FA102,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,102,25,Male,Head of Family,Preparatory,IDPs,1,1,2,3,4,0,6,8,8,1
+FA103,Idleb,Al Ma'ra,Heish,Babuline,103,31,Male,Head of Family,Primary,IDPs,1,4,2,7,7,7,0,1,7,3
+FA104,Idleb,Al Ma'ra,Heish,Babuline,104,32,Male,Head of Family,Primary,IDPs,4,4,1,2,8,4,2,7,4,0
+FA105,Idleb,Al Ma'ra,Heish,Babuline,105,31,Male,Head of Family,Preparatory,IDPs,3,1,7,5,3,1,8,1,3,7
+FA106,Idleb,Al Ma'ra,Heish,Babuline,106,42,Male,Head of Family,Primary,IDPs,3,5,7,0,6,8,1,8,5,0
+FA107,Aleppo,Jarablus,Jarablus,Jarablus,107,64,Male,Head of Family,Primary,IDPs,4,6,6,2,3,2,4,4,4,5
+FA108,Aleppo,Jarablus,Jarablus,Jarablus,108,62,Female,Head of Family,Uneducated,IDPs,2,3,2,2,3,3,7,2,5,8
+FA109,Idleb,Al Ma'ra,Kafr Nobol,Maar Tahroma,109,40,Female,Member of Family,Uneducated,IDPs,0,4,3,7,2,7,0,2,4,7
+FA110,Aleppo,Jarablus,Jarablus,Jarablus,110,60,Female,Head of Family,Uneducated,IDPs,3,3,2,8,4,7,4,7,2,2
+FA111,Aleppo,Jarablus,Jarablus,Jarablus,111,71,Male,Head of Family,Uneducated,IDPs,5,8,5,7,5,6,6,8,4,5
+FA112,Idleb,Al Ma'ra,Heish,Kafrsajna,112,69,Male,Head of Family,Primary,IDPs,8,0,3,1,3,6,7,1,0,4
+FA113,Aleppo,Jarablus,Jarablus,Jarablus,113,60,Female,Head of Family,Uneducated,IDPs,7,7,8,7,7,3,5,5,1,0
+FA114,Idleb,Al Ma'ra,Heish,Babuline,114,63,Female,Head of Family,Primary,IDPs,6,7,4,5,1,4,7,5,7,8
+FA115,Idleb,Al Ma'ra,Heish,Babuline,115,73,Male,Head of Family,Primary,IDPs,2,0,4,7,6,0,7,8,4,3
+FA116,Aleppo,Jarablus,Jarablus,Jarablus,116,66,Male,Head of Family,Uneducated,IDPs,8,5,3,0,6,4,6,4,5,3
+FA117,Aleppo,Jarablus,Jarablus,Jarablus,117,66,Male,Head of Family,Preparatory,IDPs,0,1,3,1,2,2,3,3,6,6
+FA118,Aleppo,Jarablus,Jarablus,Jarablus,118,22,Male,Member of Family,Uneducated,IDPs,2,3,7,3,6,3,1,5,6,1
+FA119,Aleppo,Jarablus,Jarablus,Jarablus,119,74,Male,Head of Family,Uneducated,IDPs,3,7,1,0,3,5,6,4,6,7
+FA120,Aleppo,Jarablus,Jarablus,Jarablus,120,70,Male,Head of Family,Uneducated,IDPs,8,2,4,4,6,8,0,6,3,4
+FA121,Aleppo,Jarablus,Jarablus,Jarablus,121,68,Male,Head of Family,Uneducated,IDPs,8,0,6,3,4,1,3,5,8,1
+FA122,Aleppo,Jarablus,Jarablus,Jarablus,122,65,Female,Head of Family,Uneducated,IDPs,7,2,3,3,2,5,2,7,5,0
+FA123,Aleppo,Jarablus,Jarablus,Jarablus,123,68,Male,Head of Family,Uneducated,IDPs,0,2,3,6,3,4,4,5,5,5
+FA124,Aleppo,Jarablus,Jarablus,Jarablus,124,70,Male,Member of Family,Uneducated,IDPs,4,5,1,0,4,6,7,8,6,3
+FA125,Aleppo,Jarablus,Jarablus,Jarablus,125,70,Male,Head of Family,Uneducated,IDPs,7,3,8,1,7,6,8,3,3,4
+FA126,Aleppo,Jarablus,Jarablus,Jarablus,126,68,Male,Head of Family,Primary,IDPs,8,1,3,3,7,0,2,5,3,7
+FA127,Aleppo,Jarablus,Jarablus,Jarablus,127,71,Male,Head of Family,Uneducated,IDPs,4,6,3,5,4,1,4,4,3,3
+FA128,Aleppo,Jarablus,Jarablus,Jarablus,128,72,Male,Head of Family,Uneducated,IDPs,4,5,8,4,1,8,1,1,0,2
+FA129,Aleppo,Jarablus,Jarablus,Jarablus,129,28,Male,Member of Family,Uneducated,IDPs,3,0,4,0,6,8,1,4,6,3
+FA130,Aleppo,Jarablus,Jarablus,Jarablus,130,56,Male,Head of Family,Uneducated,IDPs,8,7,6,7,1,6,6,7,8,7
+FA131,Aleppo,Jarablus,Jarablus,Jarablus,131,25,Male,Member of Family,Preparatory,IDPs,1,8,7,6,1,1,1,2,1,5
+FA132,Aleppo,Jarablus,Jarablus,Jarablus,132,52,Male,Head of Family,Primary,IDPs,4,5,8,8,1,3,7,6,7,7
+FA133,Aleppo,Jarablus,Jarablus,Jarablus,133,30,Male,Member of Family,Preparatory,IDPs,7,8,1,3,6,5,2,3,0,8
+FA134,Idleb,Al Ma'ra,Heish,Babuline,134,42,Male,Head of Family,Primary,IDPs,7,5,2,0,7,3,5,3,5,8
+FA135,Aleppo,Jarablus,Jarablus,Jarablus,135,43,Male,Head of Family,University,IDPs,1,4,3,8,0,7,2,6,5,8
+FA136,Aleppo,Jarablus,Jarablus,Jarablus,136,29,Male,Head of Family,Primary,IDPs,5,3,6,3,5,7,8,1,1,7
+FA137,Aleppo,Jarablus,Jarablus,Jarablus,137,33,Male,Head of Family,University,IDPs,3,0,1,4,3,8,1,3,5,4
+FA138,Aleppo,Jarablus,Jarablus,Jarablus,138,29,Male,Head of Family,Preparatory,IDPs,8,2,5,6,2,5,7,0,1,1
+FA139,Aleppo,Jarablus,Jarablus,Jarablus,139,27,Male,Head of Family,Preparatory,IDPs,2,4,6,0,5,4,3,1,6,4
+FA140,Aleppo,Jarablus,Jarablus,Jarablus,140,36,Male,Head of Family,Primary,IDPs,5,0,0,8,2,7,3,3,2,7
+FA141,Aleppo,Jarablus,Jarablus,Jarablus,141,36,Male,Head of Family,Primary,IDPs,0,4,3,5,1,0,5,7,3,0
+FA142,Aleppo,Jarablus,Jarablus,Jarablus,142,26,Female,Member of Family,Preparatory,IDPs,0,6,3,2,2,2,1,7,6,1
+FA143,Aleppo,Jarablus,Jarablus,Jarablus,143,28,Male,Head of Family,Primary,IDPs,0,6,4,0,4,6,4,6,1,7
+FA144,Aleppo,Jarablus,Jarablus,Jarablus,144,34,Female,Head of Family,Preparatory,IDPs,0,4,8,1,1,8,1,8,4,5
+FA145,Aleppo,Jarablus,Jarablus,Jarablus,145,36,Male,Head of Family,Primary,IDPs,1,5,4,2,8,4,8,1,5,6
+FA146,Aleppo,Jarablus,Jarablus,Jarablus,146,23,Male,Head of Family,Primary,IDPs,4,0,2,1,0,1,8,6,2,2
+FA147,Aleppo,Jarablus,Jarablus,Jarablus,147,24,Male,Head of Family,Primary,IDPs,6,1,8,6,0,5,5,3,5,8
+FA148,Aleppo,Jarablus,Jarablus,Jarablus,148,26,Male,Head of Family,Primary,IDPs,4,8,7,3,5,5,7,7,8,7
+FA149,Aleppo,Jarablus,Jarablus,Jarablus,149,31,Male,Head of Family,Preparatory,IDPs,8,5,4,2,2,6,4,5,5,1
+FA150,Aleppo,Jarablus,Jarablus,Jarablus,150,30,Female,Member of Family,Primary,IDPs,0,0,3,1,4,8,1,0,8,6
+FA151,Aleppo,Jarablus,Jarablus,Jarablus,151,27,Male,Head of Family,Preparatory,IDPs,0,2,6,7,7,3,8,2,7,6
+FA152,Aleppo,Jarablus,Jarablus,Jarablus,152,33,Male,Head of Family,Primary,IDPs,2,6,3,6,5,8,0,0,4,3
+FA153,Aleppo,Jarablus,Jarablus,Jarablus,153,37,Male,Head of Family,Primary,IDPs,3,5,0,7,4,2,6,2,5,7
+FA154,Aleppo,Jarablus,Jarablus,Jarablus,154,36,Male,Head of Family,Primary,IDPs,6,3,1,1,8,5,3,8,5,1
+FA155,Aleppo,Jarablus,Jarablus,Jarablus,155,24,Male,Head of Family,Primary,IDPs,7,5,2,8,8,1,3,7,6,3
+FA156,Aleppo,Jarablus,Jarablus,Jarablus,156,28,Female,Head of Family,Primary,IDPs,8,2,8,8,1,5,5,2,6,2
+FA157,Aleppo,Jarablus,Jarablus,Jarablus,157,27,Male,Head of Family,Preparatory,IDPs,8,3,3,6,7,3,3,3,4,0
+FA158,Aleppo,Jarablus,Jarablus,Jarablus,158,33,Male,Head of Family,Primary,IDPs,5,6,3,1,8,4,3,7,7,4
+FA159,Aleppo,Jarablus,Jarablus,Jarablus,159,51,Male,Head of Family,Primary,IDPs,5,1,2,7,7,7,0,5,4,6
+FA160,Aleppo,Jarablus,Jarablus,Jarablus,160,27,Male,Head of Family,Preparatory,IDPs,6,3,7,3,0,8,5,3,1,1
+FA161,Aleppo,Jarablus,Jarablus,Jarablus,161,17,Male,Head of Family,Uneducated,IDPs,1,3,3,0,3,7,4,3,4,7
+FA162,Aleppo,Jarablus,Jarablus,Jarablus,162,37,Male,Head of Family,Primary,IDPs,4,1,1,0,6,3,1,8,2,6
+FA163,Aleppo,Jarablus,Jarablus,Jarablus,163,31,Male,Head of Family,Preparatory,IDPs,8,0,4,2,1,0,3,1,6,4
+FA164,Aleppo,Jarablus,Jarablus,Jarablus,164,40,Male,Head of Family,Preparatory,IDPs,7,1,5,1,0,2,2,4,1,1
+FA165,Idleb,Harim,Dana,Atma,165,11,Male,Member of Family,Primary,IDPs,8,3,3,5,2,4,7,1,5,5
+FA166,Aleppo,Jarablus,Jarablus,Jarablus,166,38,Male,Head of Family,University,IDPs,1,7,3,2,6,8,7,4,5,0
+FA167,Idleb,Harim,Dana,Atma,167,11,Male,Member of Family,Primary,IDPs,5,5,2,7,0,5,6,2,8,2
+FA168,Idleb,Harim,Dana,Atma,168,11,Female,Member of Family,Primary,IDPs,4,1,5,0,5,3,7,0,0,1
+FA169,Idleb,Harim,Dana,Atma,169,6,Male,Member of Family,Primary,IDPs,2,2,3,7,4,1,8,6,3,3
+FA170,Idleb,Harim,Dana,Atma,170,10,Female,Member of Family,Primary,IDPs,7,1,7,2,6,3,3,5,7,7
+FA171,Aleppo,Jarablus,Jarablus,Jarablus,171,50,Male,Head of Family,Primary,IDPs,7,0,8,2,0,7,4,7,3,5
+FA172,Idleb,Harim,Dana,Atma,172,11,Male,Member of Family,Primary,IDPs,7,7,6,8,6,3,4,8,2,5
+FA173,Idleb,Harim,Dana,Atma,173,11,Male,Member of Family,Primary,IDPs,5,0,6,3,5,3,3,6,8,3
+FA174,Idleb,Harim,Dana,Atma,174,11,Female,Member of Family,Primary,IDPs,8,3,6,0,5,7,5,2,6,6
+FA175,Idleb,Harim,Dana,Atma,175,6,Male,Member of Family,Primary,IDPs,3,1,3,8,7,5,8,8,6,7
+FA176,Idleb,Harim,Dana,Atma,176,11,Female,Member of Family,Primary,IDPs,3,4,5,8,0,5,7,4,0,6
+FA177,Idleb,Harim,Dana,Atma,177,11,Female,Member of Family,Primary,IDPs,0,1,2,7,2,7,7,7,7,5
+FA178,Aleppo,Jarablus,Jarablus,Jarablus,178,39,Male,Head of Family,Primary,IDPs,5,6,4,1,0,8,8,8,0,2
+FA179,Idleb,Harim,Dana,Atma,179,11,Male,Member of Family,Primary,IDPs,1,2,6,2,5,3,3,2,3,3
+FA180,Idleb,Harim,Dana,Atma,180,11,Female,Member of Family,Primary,IDPs,0,3,5,5,4,6,0,2,7,1
+FA181,Idleb,Harim,Dana,Atma,181,11,Male,Member of Family,Primary,IDPs,5,5,0,8,7,4,5,4,4,4
+FA182,Idleb,Harim,Dana,Atma,182,11,Male,Member of Family,Primary,IDPs,2,7,6,6,1,2,2,0,3,5
+FA183,Idleb,Harim,Dana,Atma,183,11,Female,Member of Family,Primary,IDPs,1,3,8,5,6,0,2,0,7,0
+FA184,Idleb,Harim,Dana,Atma,184,11,Female,Member of Family,Primary,IDPs,1,7,8,6,0,6,5,7,2,4
+FA185,Idleb,Harim,Dana,Atma,185,11,Female,Member of Family,Primary,IDPs,6,8,3,2,5,8,1,4,7,1
+FA186,Idleb,Harim,Dana,Atma,186,11,Female,Member of Family,Primary,IDPs,7,2,5,6,0,5,3,1,0,1
+FA187,Idleb,Harim,Dana,Atma,187,11,Female,Member of Family,Primary,IDPs,2,7,7,2,7,4,6,7,7,6
+FA188,Aleppo,Jarablus,Jarablus,Jarablus,188,48,Male,Head of Family,Primary,IDPs,4,6,4,5,7,5,1,2,5,6
+FA189,Idleb,Harim,Dana,Atma,189,11,Female,Member of Family,Primary,IDPs,5,8,0,5,0,4,0,4,1,8
+FA190,Idleb,Harim,Dana,Atma,190,10,Female,Member of Family,Primary,IDPs,5,7,0,7,2,7,7,5,3,5
+FA191,Aleppo,Jarablus,Jarablus,Jarablus,191,66,Male,Head of Family,Uneducated,IDPs,8,7,3,1,0,7,0,0,2,1
+FA192,Idleb,Harim,Dana,Atma,192,11,Male,Member of Family,Primary,IDPs,4,8,8,8,3,7,3,3,4,6
+FA193,Idleb,Harim,Dana,Atma,193,11,Male,Member of Family,Primary,IDPs,7,8,4,8,7,8,0,8,3,8
+FA194,Idleb,Harim,Dana,Atma,194,11,Male,Member of Family,Primary,IDPs,6,8,2,8,0,6,2,4,2,6
+FA195,Idleb,Harim,Dana,Atma,195,10,Male,Member of Family,Primary,IDPs,4,5,8,4,7,8,7,5,0,4
+FA196,Idleb,Harim,Dana,Atma,196,9,Male,Member of Family,Primary,IDPs,0,4,7,6,2,0,8,5,0,4
+FA197,Aleppo,Jarablus,Jarablus,Jarablus,197,61,Male,Head of Family,Uneducated,IDPs,6,1,1,8,2,0,8,8,1,4
+FA198,Idleb,Harim,Dana,Atma,198,11,Female,Member of Family,Primary,IDPs,2,7,6,0,3,1,5,2,4,6
+FA199,Aleppo,Jarablus,Jarablus,Jarablus,199,40,Male,Head of Family,Preparatory,IDPs,1,4,1,6,0,5,6,6,1,8
+FA200,Idleb,Harim,Dana,Atma,200,9,Female,Member of Family,Primary,IDPs,0,6,5,3,2,5,8,2,2,0
+FA201,Idleb,Harim,Dana,Atma,201,7,Female,Member of Family,Primary,IDPs,5,0,2,8,2,2,6,6,3,4
+FA202,Idleb,Harim,Dana,Atma,202,9,Female,Member of Family,Primary,IDPs,7,0,4,5,4,3,1,7,4,5
+FA203,Aleppo,Jarablus,Jarablus,Jarablus,203,47,Male,Head of Family,Primary,IDPs,1,2,5,4,7,7,7,5,3,8
+FA204,Idleb,Harim,Dana,Atma,204,9,Female,Member of Family,Primary,IDPs,1,5,7,6,6,4,5,5,1,1
+FA205,Idleb,Harim,Dana,Atma,205,9,Female,Member of Family,Primary,IDPs,3,8,8,8,7,7,2,3,6,6
+FA206,Idleb,Harim,Dana,Atma,206,11,Female,Member of Family,Primary,IDPs,5,0,7,5,7,1,4,7,0,6
+FA207,Idleb,Harim,Dana,Atma,207,9,Male,Member of Family,Primary,IDPs,7,3,7,4,6,1,7,4,1,6
+FA208,Aleppo,Jarablus,Jarablus,Jarablus,208,24,Male,Head of Family,Primary,IDPs,0,3,7,8,0,6,0,7,0,7
+FA209,Idleb,Harim,Dana,Atma,209,6,Male,Member of Family,Primary,IDPs,4,0,0,3,8,5,5,2,7,8
+FA210,Aleppo,Jarablus,Jarablus,Jarablus,210,38,Female,Head of Family,Primary,IDPs,2,8,0,2,1,4,4,2,5,5
+FA211,Idleb,Harim,Dana,Atma,211,9,Male,Member of Family,Primary,IDPs,1,8,1,3,3,2,8,7,7,8
+FA212,Idleb,Harim,Dana,Atma,212,9,Male,Member of Family,Primary,IDPs,4,3,1,7,1,7,6,2,3,0
+FA213,Idleb,Harim,Dana,Atma,213,11,Male,Member of Family,Primary,IDPs,5,0,1,8,4,4,1,6,5,0
+FA214,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,214,64,Female,Head of Family,Uneducated,IDPs,2,8,1,0,5,5,5,6,8,3
+FA215,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,215,23,Male,Head of Family,Primary,IDPs,7,8,3,6,4,4,2,7,0,2
+FA216,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,216,36,Male,Head of Family,Primary,IDPs,2,5,2,3,2,1,8,2,7,5
+FA217,Idleb,Harim,Dana,Atma,217,11,Female,Member of Family,Primary,IDPs,3,1,2,3,0,5,3,6,1,7
+FA218,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,218,66,Male,Head of Family,Primary,IDPs,8,3,7,1,6,5,6,4,8,2
+FA219,Idleb,Harim,Dana,Atma,219,12,Female,Member of Family,Primary,IDPs,7,4,2,2,8,4,8,3,1,6
+FA220,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,220,30,Male,Head of Family,Preparatory,IDPs,6,2,8,1,2,7,4,0,0,1
+FA221,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,221,37,Female,Head of Family,Uneducated,IDPs,5,4,5,7,2,5,1,0,3,8
+FA222,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,222,40,Male,Head of Family,Primary,IDPs,2,6,2,4,8,0,4,6,1,4
+FA223,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,223,35,Male,Head of Family,Primary,IDPs,5,5,7,0,6,2,6,0,3,7
+FA224,Idleb,Harim,Dana,Atma,224,12,Female,Member of Family,Primary,IDPs,0,5,4,5,0,3,5,4,1,8
+FA225,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,225,27,Male,Head of Family,Preparatory,IDPs,8,6,1,3,1,4,4,2,2,0
+FA226,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,226,55,Female,Head of Family,Uneducated,IDPs,8,3,2,1,5,4,5,3,7,7
+FA227,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,227,25,Male,Head of Family,Preparatory,IDPs,3,5,5,6,5,2,0,4,4,5
+FA228,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,228,25,Female,Head of Family,Primary,IDPs,7,5,5,5,4,1,6,1,2,3
+FA229,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,229,33,Female,Head of Family,Primary,IDPs,3,7,2,7,4,6,2,1,3,6
+FA230,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,230,42,Male,Head of Family,Uneducated,IDPs,5,0,5,0,8,8,8,2,4,5
+FA231,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,231,55,Male,Head of Family,Uneducated,IDPs,4,3,4,0,5,0,3,3,4,4
+FA232,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,232,31,Female,Head of Family,Primary,IDPs,2,2,0,1,1,4,7,3,0,8
+FA233,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,233,26,Female,Head of Family,Primary,IDPs,7,1,7,3,6,0,2,0,1,0
+FA234,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,234,22,Female,Head of Family,Uneducated,IDPs,5,7,7,5,5,5,2,3,7,0
+FA235,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,235,28,Female,Head of Family,Primary,IDPs,0,5,3,3,8,6,7,4,8,8
+FA236,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,236,28,Female,Head of Family,Primary,IDPs,7,4,1,5,0,0,3,2,4,8
+FA237,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,237,60,Male,Head of Family,Uneducated,IDPs,0,2,6,6,3,4,0,3,2,4
+FA238,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,238,35,Female,Head of Family,Primary,IDPs,1,0,6,0,2,3,1,2,4,8
+FA239,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,239,58,Female,Head of Family,Uneducated,IDPs,0,6,7,2,8,6,8,2,4,4
+FA240,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,240,34,Male,Head of Family,Primary,IDPs,6,4,4,8,1,4,5,5,1,2
+FA241,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,241,35,Male,Head of Family,Primary,IDPs,4,4,5,0,5,5,2,5,4,1
+FA242,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,242,37,Male,Head of Family,Primary,IDPs,4,5,1,5,4,6,6,3,6,8
+FA243,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,243,22,Female,Head of Family,Primary,IDPs,1,0,7,7,6,2,6,5,2,8
+FA244,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,244,37,Male,Head of Family,Primary,IDPs,7,1,2,8,2,2,0,3,7,3
+FA245,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,245,54,Male,Head of Family,Uneducated,IDPs,4,7,2,6,3,2,1,0,1,5
+FA246,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,246,50,Female,Head of Family,Uneducated,IDPs,4,2,3,8,2,6,8,5,6,5
+FA247,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,247,63,Female,Head of Family,Uneducated,IDPs,8,4,0,3,4,4,4,6,5,2
+FA248,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,248,55,Male,Head of Family,Primary,IDPs,8,7,8,2,4,1,8,2,1,2
+FA249,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,249,35,Female,Head of Family,Primary,IDPs,4,7,1,0,1,2,7,8,7,6
+FA250,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,250,22,Male,Head of Family,Primary,IDPs,5,2,7,7,2,3,7,5,6,5
+FA251,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,251,19,Male,Head of Family,Preparatory,IDPs,3,2,1,7,6,3,5,1,2,3
+FA252,Idleb,Harim,Dana,Atma,252,12,Female,Member of Family,Primary,IDPs,1,0,5,6,1,3,4,6,1,8
+FA253,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,253,25,Male,Head of Family,Preparatory,IDPs,2,5,4,6,2,8,5,4,8,2
+FA254,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,254,42,Female,Head of Family,Uneducated,IDPs,8,4,3,3,6,1,0,5,0,1
+FA255,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,255,29,Male,Head of Family,Primary,IDPs,0,6,5,1,8,5,4,4,8,7
+FA256,Aleppo,Jarablus,Jarablus,Jarablus,256,56,Male,Head of Family,Primary,IDPs,5,5,0,1,5,4,8,7,5,2
+FA257,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,257,24,Male,Head of Family,Preparatory,IDPs,8,5,8,6,6,2,2,4,3,6
+FA258,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,258,47,Male,Head of Family,Primary,IDPs,1,5,1,5,1,0,4,8,5,4
+FA259,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,259,39,Female,Head of Family,Primary,IDPs,2,7,7,6,7,6,2,7,8,3
+FA260,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,260,37,Male,Head of Family,Primary,IDPs,1,6,5,2,2,4,2,5,6,1
+FA261,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,261,40,Female,Head of Family,Primary,IDPs,3,1,3,4,2,6,8,5,2,5
+FA262,Aleppo,Jarablus,Jarablus,Jarablus,262,24,Female,Head of Family,Primary,IDPs,6,3,3,0,6,1,7,6,6,0
+FA263,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,263,27,Female,Head of Family,Primary,IDPs,0,3,1,0,5,0,3,3,5,2
+FA264,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,264,60,Male,Head of Family,Primary,IDPs,2,7,6,2,8,3,8,3,2,5
+FA265,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,265,50,Female,Head of Family,Primary,IDPs,4,2,6,3,5,8,1,1,0,8
+FA266,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,266,22,Female,Head of Family,Primary,IDPs,4,5,0,5,3,2,0,2,2,3
+FA267,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,267,22,Female,Head of Family,Primary,IDPs,7,0,4,5,5,8,6,3,7,3
+FA268,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,268,47,Female,Head of Family,Primary,IDPs,1,7,6,3,4,5,2,3,8,2
+FA269,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,269,80,Male,Head of Family,Primary,IDPs,3,7,2,6,0,4,4,3,3,5
+FA270,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,270,19,Female,Head of Family,Primary,IDPs,3,1,7,1,2,5,8,0,8,8
+FA271,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,271,19,Male,Head of Family,Primary,IDPs,8,8,3,2,3,5,3,1,1,2
+FA272,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,272,54,Female,Head of Family,Primary,IDPs,4,5,1,0,6,0,5,0,3,1
+FA273,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,273,55,Male,Head of Family,Primary,IDPs,7,3,5,8,4,7,0,5,7,1
+FA274,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,274,34,Female,Head of Family,Primary,IDPs,1,8,4,1,2,5,6,1,0,7
+FA275,Idleb,Harim,Dana,Atma,275,13,Male,Member of Family,Primary,IDPs,4,3,7,6,3,3,6,4,1,4
+FA276,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,276,34,Female,Head of Family,Primary,IDPs,1,3,7,6,4,5,6,0,4,8
+FA277,Aleppo,Jarablus,Jarablus,Jarablus,277,66,Male,Head of Family,Primary,IDPs,2,1,4,5,8,5,3,7,5,1
+FA278,Idleb,Harim,Dana,Atma,278,12,Female,Member of Family,Primary,IDPs,1,7,8,0,7,1,7,4,2,8
+FA279,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,279,39,Female,Head of Family,Primary,IDPs,7,1,7,8,2,3,0,4,4,3
+FA280,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,280,22,Male,Head of Family,Primary,IDPs,7,5,3,8,6,0,6,8,8,0
+FA281,Aleppo,Jarablus,Jarablus,Jarablus,281,50,Female,Head of Family,Uneducated,IDPs,3,6,5,4,0,3,4,8,8,1
+FA282,Idleb,Harim,Dana,Atma,282,12,Male,Member of Family,Primary,IDPs,2,4,8,8,0,1,3,7,7,3
+FA283,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,283,40,Female,Head of Family,Primary,IDPs,8,2,3,7,6,5,5,7,0,3
+FA284,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,284,79,Male,Head of Family,Primary,IDPs,2,5,6,4,8,5,3,8,4,5
+FA285,Aleppo,Jebel Saman,Zarbah,Zarbah,285,30,Female,Member of Family,Primary,IDPs,0,7,3,5,6,7,7,1,1,6
+FA286,Aleppo,Jebel Saman,Zarbah,Zarbah,286,25,Male,Head of Family,Primary,IDPs,8,7,1,8,2,5,1,6,6,6
+FA287,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,287,34,Female,Head of Family,Primary,IDPs,6,5,5,6,0,2,3,2,7,2
+FA288,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,288,49,Male,Head of Family,Uneducated,IDPs,6,2,1,2,0,4,7,2,4,4
+FA289,Aleppo,Jebel Saman,Zarbah,Zarbah,289,30,Male,Head of Family,Primary,IDPs,0,0,5,7,3,3,1,5,0,5
+FA290,Aleppo,Jebel Saman,Zarbah,Zarbah,290,50,Male,Head of Family,Primary,IDPs,1,2,4,4,6,7,3,8,7,6
+FA291,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,291,29,Female,Head of Family,Primary,IDPs,4,5,5,8,7,2,4,5,5,0
+FA292,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,292,41,Male,Head of Family,Uneducated,IDPs,7,0,2,1,3,3,6,1,1,5
+FA293,Aleppo,Jebel Saman,Zarbah,Zarbah,293,43,Male,Head of Family,Primary,IDPs,1,1,3,1,1,3,5,5,2,4
+FA294,Aleppo,Jebel Saman,Zarbah,Zarbah,294,70,Male,Member of Family,Uneducated,IDPs,7,5,3,0,6,6,8,2,0,7
+FA295,Aleppo,Jebel Saman,Zarbah,Zarbah,295,75,Male,Head of Family,Uneducated,IDPs,7,4,4,0,2,3,7,0,2,4
+FA296,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,296,44,Male,Head of Family,Primary,IDPs,2,3,8,7,3,6,2,7,3,6
+FA297,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,297,40,Female,Head of Family,Uneducated,IDPs,2,2,7,6,1,1,0,1,6,7
+FA298,Idleb,Harim,Dana,Atma,298,12,Male,Member of Family,Primary,IDPs,8,5,4,7,6,0,5,2,5,5
+FA299,Aleppo,Jebel Saman,Zarbah,Zarbah,299,35,Male,Head of Family,Primary,IDPs,8,3,6,8,6,6,4,5,3,6
+FA300,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,300,46,Female,Head of Family,Uneducated,IDPs,5,2,8,7,4,4,8,5,8,1
+FA301,Aleppo,Jebel Saman,Zarbah,Abad,301,47,Male,Head of Family,Primary,IDPs,0,8,3,8,7,3,6,1,8,4
+FA302,Aleppo,Jebel Saman,Zarbah,Abad,302,56,Male,Head of Family,Uneducated,IDPs,3,2,3,0,6,6,8,3,6,0
+FA303,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,303,29,Male,Head of Family,Preparatory,IDPs,0,2,0,6,1,0,8,6,4,6
+FA304,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,304,32,Female,Head of Family,Uneducated,IDPs,8,5,2,4,0,6,2,2,0,3
+FA305,Aleppo,Jebel Saman,Zarbah,Abad,305,25,Female,Member of Family,Primary,IDPs,3,0,1,8,3,2,6,2,2,3
+FA306,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,306,52,Male,Head of Family,Primary,IDPs,3,3,1,7,6,6,2,4,8,7
+FA307,Aleppo,Jebel Saman,Zarbah,Abad,307,43,Female,Member of Family,Uneducated,IDPs,5,7,7,2,7,1,5,8,1,1
+FA308,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,308,24,Male,Head of Family,Primary,IDPs,5,4,2,3,7,2,7,8,1,1
+FA309,Aleppo,Jebel Saman,Zarbah,Abad,309,56,Female,Head of Family,Uneducated,IDPs,2,4,8,1,5,7,1,7,8,6
+FA310,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,310,38,Male,Head of Family,Primary,IDPs,3,0,1,1,7,6,5,1,7,3
+FA311,Aleppo,Jebel Saman,Zarbah,Abad,311,54,Female,Member of Family,Uneducated,IDPs,3,2,4,1,6,0,3,0,4,2
+FA312,Idleb,Harim,Dana,Atma,312,12,Male,Member of Family,Primary,IDPs,2,4,2,0,1,5,5,6,7,7
+FA313,Aleppo,Jebel Saman,Zarbah,Abad,313,33,Female,Member of Family,Primary,IDPs,0,5,5,4,7,5,4,7,8,8
+FA314,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,314,42,Female,Head of Family,Uneducated,IDPs,0,7,6,2,0,8,2,7,1,2
+FA315,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,315,25,Male,Head of Family,Primary,IDPs,5,5,0,3,1,7,7,3,8,7
+FA316,Aleppo,Jebel Saman,Zarbah,Abad,316,35,Female,Member of Family,Uneducated,IDPs,5,5,8,5,0,3,1,3,7,0
+FA317,Aleppo,Jebel Saman,Zarbah,Abad,317,35,Female,Member of Family,Primary,IDPs,4,7,3,8,6,4,1,5,0,7
+FA318,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,318,39,Male,Head of Family,Primary,IDPs,7,8,2,5,2,5,8,2,2,8
+FA319,Aleppo,Jebel Saman,Zarbah,Abad,319,35,Female,Member of Family,Uneducated,IDPs,4,1,3,3,3,5,1,2,1,2
+FA320,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,320,48,Female,Head of Family,Uneducated,IDPs,1,3,3,3,6,4,2,8,1,1
+FA321,Aleppo,Jebel Saman,Zarbah,Talafeh,321,32,Male,Head of Family,Primary,IDPs,6,3,3,8,0,1,4,1,4,4
+FA322,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,322,35,Female,Head of Family,Primary,IDPs,5,8,4,7,6,5,1,3,5,1
+FA323,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,323,29,Male,Head of Family,Primary,IDPs,5,4,6,0,3,6,4,3,8,8
+FA324,Aleppo,Jebel Saman,Zarbah,Talafeh,324,43,Female,Head of Family,Uneducated,IDPs,5,5,8,5,1,8,0,5,2,8
+FA325,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,325,55,Female,Head of Family,Primary,IDPs,3,7,0,3,8,0,7,2,7,0
+FA326,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,326,22,Male,Head of Family,Primary,IDPs,7,1,7,0,7,6,8,8,4,3
+FA327,Aleppo,Jebel Saman,Zarbah,Talafeh,327,56,Male,Head of Family,Uneducated,IDPs,1,1,1,5,3,8,3,7,7,4
+FA328,Aleppo,Jebel Saman,Zarbah,Talafeh,328,32,Female,Head of Family,Primary,IDPs,1,0,3,2,2,6,4,1,2,4
+FA329,Idleb,Harim,Dana,Atma,329,11,Female,Member of Family,Primary,IDPs,4,3,3,3,7,2,8,5,1,2
+FA330,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,330,39,Female,Head of Family,Primary,IDPs,8,1,1,1,5,4,3,8,4,3
+FA331,Aleppo,Jebel Saman,Zarbah,Talafeh,331,56,Female,Head of Family,Uneducated,IDPs,2,3,8,1,2,0,5,7,6,4
+FA332,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,332,32,Male,Head of Family,Primary,IDPs,2,2,0,7,8,5,3,3,5,1
+FA333,Idleb,Harim,Dana,Atma,333,11,Male,Member of Family,Primary,IDPs,6,3,8,0,6,5,7,1,5,1
+FA334,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,334,35,Female,Head of Family,Primary,IDPs,1,5,0,3,0,1,2,3,2,1
+FA335,Aleppo,Jebel Saman,Zarbah,Talafeh,335,32,Male,Head of Family,Primary,IDPs,8,3,3,4,2,2,8,4,2,4
+FA336,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,336,24,Male,Head of Family,Primary,IDPs,4,8,3,3,1,7,0,3,6,8
+FA337,Aleppo,Jebel Saman,Zarbah,Talafeh,337,35,Male,Head of Family,Primary,IDPs,3,8,1,8,8,5,6,6,6,5
+FA338,Aleppo,Jebel Saman,Zarbah,Talafeh,338,35,Female,Member of Family,Uneducated,IDPs,6,3,0,0,3,5,0,6,2,8
+FA339,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,339,32,Female,Head of Family,Primary,IDPs,8,3,7,3,6,0,6,0,1,4
+FA340,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,340,43,Male,Head of Family,Primary,IDPs,4,2,8,0,5,4,7,1,3,8
+FA341,Aleppo,Jebel Saman,Zarbah,Talafeh,341,25,Male,Head of Family,Primary,IDPs,5,4,2,4,3,0,3,1,7,8
+FA342,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,342,56,Male,Head of Family,Primary,IDPs,7,5,4,6,4,0,1,7,7,7
+FA343,Aleppo,Jebel Saman,Zarbah,Talafeh,343,54,Male,Head of Family,Uneducated,IDPs,2,5,0,2,6,3,3,3,1,5
+FA344,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,344,28,Female,Head of Family,Primary,IDPs,5,4,5,4,3,2,3,3,2,0
+FA345,Idleb,Harim,Dana,Atma,345,8,Female,Member of Family,Primary,IDPs,3,8,8,6,2,7,0,2,3,5
+FA346,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,346,31,Male,Head of Family,Primary,IDPs,2,4,1,7,0,3,6,3,3,1
+FA347,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,347,32,Male,Head of Family,Primary,IDPs,7,0,5,8,7,8,4,2,2,7
+FA348,Aleppo,Jebel Saman,Zarbah,Talafeh,348,43,Male,Head of Family,Primary,IDPs,7,5,0,6,6,3,4,1,1,3
+FA349,Aleppo,Jebel Saman,Zarbah,Talafeh,349,45,Female,Member of Family,Uneducated,IDPs,7,4,1,5,0,8,2,7,0,8
+FA350,Aleppo,Jebel Saman,Zarbah,Talafeh,350,33,Male,Head of Family,Primary,IDPs,3,8,1,3,6,1,4,0,1,2
+FA351,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,351,68,Female,Head of Family,Primary,IDPs,6,7,1,4,1,1,7,3,2,0
+FA352,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,352,75,Male,Head of Family,Primary,IDPs,7,4,7,2,2,7,2,1,5,4
+FA353,Aleppo,Jebel Saman,Zarbah,Talafeh,353,32,Male,Head of Family,Primary,IDPs,8,0,4,1,0,3,0,2,4,7
+FA354,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,354,38,Male,Head of Family,Primary,IDPs,8,1,7,0,1,0,8,0,3,8
+FA355,Idleb,Harim,Dana,Atma,355,10,Female,Member of Family,Primary,IDPs,3,6,2,7,7,1,6,0,2,4
+FA356,Aleppo,Jebel Saman,Zarbah,Talafeh,356,35,Male,Head of Family,Primary,IDPs,2,8,0,8,5,1,5,6,2,3
+FA357,Aleppo,Jebel Saman,Zarbah,Talafeh,357,25,Male,Head of Family,Preparatory,IDPs,0,8,4,4,3,5,7,8,5,4
+FA358,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,358,38,Female,Head of Family,Primary,IDPs,7,5,5,2,1,5,3,1,7,3
+FA359,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,359,40,Male,Head of Family,Primary,IDPs,8,8,6,0,7,5,3,3,1,5
+FA360,Idleb,Harim,Dana,Atma,360,10,Male,Member of Family,Primary,IDPs,1,6,8,6,0,7,7,6,5,5
+FA361,Idleb,Harim,Dana,Atma,361,11,Female,Member of Family,Primary,IDPs,6,0,5,8,5,2,0,8,3,5
+FA362,Aleppo,Jebel Saman,Zarbah,Jeb Kas,362,53,Male,Head of Family,Uneducated,IDPs,4,8,4,2,1,5,2,2,0,1
+FA363,Aleppo,Jebel Saman,Zarbah,Jeb Kas,363,61,Female,Member of Family,Uneducated,IDPs,7,5,7,1,1,8,5,5,8,0
+FA364,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,364,51,Male,Head of Family,Primary,IDPs,0,7,0,3,6,3,1,6,1,8
+FA365,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,365,33,Female,Head of Family,Primary,IDPs,0,2,4,1,6,8,4,1,1,4
+FA366,Aleppo,Jebel Saman,Zarbah,Jeb Kas,366,52,Male,Head of Family,Uneducated,IDPs,0,2,8,8,6,4,7,6,5,5
+FA367,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,367,38,Male,Head of Family,Primary,IDPs,5,0,2,2,0,1,1,6,0,3
+FA368,Idleb,Harim,Dana,Atma,368,7,Male,Member of Family,Primary,IDPs,1,2,8,8,2,4,5,8,8,6
+FA369,Aleppo,Jebel Saman,Zarbah,Jeb Kas,369,30,Male,Head of Family,Primary,IDPs,7,6,3,6,4,2,7,8,8,8
+FA370,Aleppo,Jebel Saman,Zarbah,Jeb Kas,370,29,Female,Member of Family,Uneducated,IDPs,3,5,4,5,3,0,5,8,2,4
+FA371,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,371,52,Female,Head of Family,Primary,IDPs,1,8,3,6,6,6,6,5,2,3
+FA372,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,372,38,Male,Head of Family,Primary,IDPs,3,5,7,5,0,7,3,1,4,5
+FA373,Aleppo,Jarablus,Jarablus,Jarablus,373,62,Male,Head of Family,Primary,IDPs,2,2,4,3,0,5,4,1,4,7
+FA374,Aleppo,Jebel Saman,Zarbah,Jeb Kas,374,48,Male,Head of Family,Primary,IDPs,7,0,4,8,7,7,2,3,0,8
+FA375,Aleppo,Jebel Saman,Zarbah,Jeb Kas,375,51,Male,Head of Family,Uneducated,IDPs,6,4,5,3,7,7,2,8,3,3
+FA376,Aleppo,Jebel Saman,Zarbah,Jeb Kas,376,28,Female,Member of Family,Uneducated,IDPs,5,0,2,5,4,7,4,6,3,3
+FA377,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,377,41,Female,Head of Family,Primary,IDPs,8,1,5,6,0,2,2,1,2,2
+FA378,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,378,30,Male,Head of Family,Primary,IDPs,5,2,0,8,5,3,0,3,8,5
+FA379,Aleppo,Jebel Saman,Zarbah,Jeb Kas,379,52,Female,Member of Family,Uneducated,IDPs,2,0,1,7,4,6,1,2,2,5
+FA380,Aleppo,Jebel Saman,Zarbah,Jeb Kas,380,45,Male,Head of Family,Uneducated,IDPs,2,6,1,4,8,0,6,6,1,0
+FA381,Aleppo,Jebel Saman,Zarbah,Jeb Kas,381,40,Male,Head of Family,Preparatory,IDPs,6,8,0,0,4,4,3,3,8,0
+FA382,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,382,33,Female,Head of Family,Primary,IDPs,2,5,7,5,5,2,2,2,1,8
+FA383,Aleppo,Jebel Saman,Zarbah,Kusniya,383,33,Male,Head of Family,Primary,IDPs,4,0,1,7,2,8,3,0,1,4
+FA384,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,384,27,Male,Head of Family,Primary,IDPs,5,1,3,6,1,2,5,7,3,5
+FA385,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,385,46,Female,Head of Family,Primary,IDPs,5,7,7,4,5,7,4,4,0,6
+FA386,Aleppo,Jebel Saman,Zarbah,Kusniya,386,29,Male,Head of Family,Primary,IDPs,6,7,4,1,4,3,7,3,2,3
+FA387,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,387,52,Male,Head of Family,Primary,IDPs,8,2,2,4,4,8,6,2,1,7
+FA388,Idleb,Harim,Dana,Atma,388,10,Male,Member of Family,Primary,IDPs,2,8,0,3,6,6,3,2,7,3
+FA389,Aleppo,Jebel Saman,Zarbah,Kusniya,389,44,Male,Head of Family,Primary,IDPs,8,2,0,0,5,3,0,0,0,8
+FA390,Aleppo,Jebel Saman,Zarbah,Kusniya,390,51,Male,Head of Family,Primary,IDPs,4,4,3,2,4,2,0,1,6,4
+FA391,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,391,38,Female,Head of Family,Primary,IDPs,3,1,3,0,6,1,7,1,5,2
+FA392,Aleppo,Jebel Saman,Zarbah,Kusniya,392,42,Male,Head of Family,Uneducated,IDPs,8,0,7,5,7,7,5,7,3,2
+FA393,Aleppo,Jebel Saman,Zarbah,Kusniya,393,35,Male,Head of Family,Primary,IDPs,0,6,4,3,7,7,8,5,6,1
+FA394,Idleb,Harim,Dana,Atma,394,13,Male,Member of Family,Primary,IDPs,5,7,5,8,6,8,7,4,3,8
+FA395,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,395,43,Male,Head of Family,Primary,IDPs,4,3,5,7,5,0,8,5,5,8
+FA396,Aleppo,Jebel Saman,Zarbah,Kusniya,396,42,Male,Head of Family,Primary,IDPs,2,2,1,1,6,5,6,7,3,0
+FA397,Aleppo,Jarablus,Jarablus,Jarablus,397,58,Male,Head of Family,Primary,IDPs,7,4,0,3,5,6,4,0,5,0
+FA398,Aleppo,Jebel Saman,Zarbah,Kusniya,398,31,Male,Head of Family,Preparatory,IDPs,8,4,5,4,4,0,3,8,1,5
+FA399,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,399,32,Male,Head of Family,Primary,IDPs,8,4,6,1,0,6,6,6,8,8
+FA400,Aleppo,Jebel Saman,Zarbah,Kusniya,400,29,Male,Head of Family,Preparatory,IDPs,3,1,8,1,4,7,4,0,4,1
+FA401,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,401,37,Female,Head of Family,Primary,IDPs,2,8,4,2,5,5,4,0,0,3
+FA402,Aleppo,Jebel Saman,Zarbah,Kusniya,402,34,Male,Head of Family,Preparatory,IDPs,8,1,3,6,2,4,0,3,8,1
+FA403,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,403,47,Male,Head of Family,Primary,IDPs,0,8,0,8,6,0,0,3,7,5
+FA404,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,404,27,Male,Head of Family,Primary,IDPs,6,7,3,4,8,3,2,7,6,6
+FA405,Aleppo,Jebel Saman,Zarbah,Kusniya,405,41,Female,Member of Family,Uneducated,IDPs,5,5,1,0,7,1,3,8,1,4
+FA406,Idleb,Harim,Dana,Atma,406,9,Female,Member of Family,Primary,IDPs,3,7,1,1,5,2,3,3,0,3
+FA407,Aleppo,Jebel Saman,Zarbah,Kusniya,407,33,Male,Head of Family,Primary,IDPs,4,0,2,8,3,7,6,6,0,8
+FA408,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,408,34,Male,Head of Family,Primary,IDPs,8,0,0,7,4,1,4,0,7,2
+FA409,Aleppo,Jebel Saman,Zarbah,Kusniya,409,31,Male,Head of Family,Primary,IDPs,4,2,4,4,3,7,1,7,6,4
+FA410,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,410,32,Male,Head of Family,Primary,IDPs,2,0,6,7,7,4,4,1,2,7
+FA411,Aleppo,Jebel Saman,Zarbah,Kusniya,411,44,Female,Member of Family,Uneducated,IDPs,4,8,1,1,0,5,5,1,2,2
+FA412,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,412,70,Female,Head of Family,Primary,IDPs,8,5,7,2,1,0,8,5,3,3
+FA413,Aleppo,Jebel Saman,Zarbah,Zarbah,413,52,Female,Head of Family,Uneducated,IDPs,8,2,6,4,7,8,6,5,8,5
+FA414,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,414,35,Female,Head of Family,Primary,IDPs,3,2,4,7,3,0,5,3,5,2
+FA415,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,415,41,Male,Head of Family,Primary,IDPs,0,5,7,8,3,1,6,6,1,0
+FA416,Aleppo,Jebel Saman,Zarbah,Kusniya,416,45,Male,Head of Family,Primary,IDPs,0,5,5,8,4,1,3,3,8,5
+FA417,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,417,49,Male,Head of Family,Primary,IDPs,0,6,2,8,0,0,7,3,6,5
+FA418,Idleb,Harim,Dana,Atma,418,8,Male,Member of Family,Primary,IDPs,4,4,2,0,7,3,5,7,1,8
+FA419,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,419,47,Female,Head of Family,Primary,IDPs,5,3,4,7,3,2,7,2,3,8
+FA420,Aleppo,Jebel Saman,Zarbah,Zarbah,420,52,Female,Head of Family,Uneducated,IDPs,3,7,0,5,6,7,2,7,5,8
+FA421,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,421,42,Female,Head of Family,Primary,IDPs,0,0,2,1,7,6,0,5,0,2
+FA422,Aleppo,Jebel Saman,Zarbah,Zarbah,422,24,Female,Member of Family,Primary,IDPs,1,1,3,4,7,2,4,5,2,3
+FA423,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,423,23,Male,Head of Family,Primary,IDPs,6,3,3,8,7,3,7,4,8,8
+FA424,Aleppo,Jebel Saman,Zarbah,Zarbah,424,42,Male,Head of Family,Preparatory,IDPs,3,5,3,1,8,5,6,2,5,1
+FA425,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,425,27,Female,Head of Family,Primary,IDPs,7,1,5,7,7,3,4,6,2,5
+FA426,Aleppo,Jebel Saman,Zarbah,Zarbah,426,55,Male,Head of Family,Primary,IDPs,3,8,5,5,5,2,4,1,0,0
+FA427,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,427,72,Male,Head of Family,Uneducated,IDPs,0,1,0,5,2,1,4,4,8,1
+FA428,Aleppo,Jebel Saman,Zarbah,Zarbah,428,38,Male,Head of Family,Preparatory,IDPs,1,3,5,4,1,4,1,7,5,1
+FA429,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,429,28,Female,Head of Family,Primary,IDPs,1,2,2,5,7,5,6,0,6,0
+FA430,Idleb,Harim,Dana,Atma,430,8,Male,Member of Family,Primary,IDPs,3,4,3,4,4,2,1,3,3,2
+FA431,Aleppo,Jebel Saman,Zarbah,Zarbah,431,62,Female,Head of Family,Uneducated,IDPs,3,3,5,1,1,1,8,0,8,5
+FA432,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,432,27,Male,Head of Family,Primary,IDPs,6,5,2,1,8,5,7,4,1,3
+FA433,Aleppo,Jebel Saman,Zarbah,Zarbah,433,67,Female,Head of Family,Uneducated,IDPs,5,7,2,6,1,0,7,0,1,2
+FA434,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,434,37,Female,Head of Family,Primary,IDPs,6,8,2,7,3,1,4,2,4,3
+FA435,Aleppo,Jebel Saman,Zarbah,Zarbah,435,36,Male,Head of Family,Primary,IDPs,4,7,6,2,3,6,7,7,0,6
+FA436,Idleb,Harim,Dana,Atma,436,8,Male,Member of Family,Primary,IDPs,4,7,2,1,6,8,2,7,8,2
+FA437,Aleppo,Jebel Saman,Zarbah,Zarbah,437,57,Male,Head of Family,Uneducated,IDPs,6,1,8,0,1,0,6,5,2,1
+FA438,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,438,37,Male,Head of Family,Preparatory,IDPs,6,4,5,1,8,7,5,4,8,6
+FA439,Aleppo,Jebel Saman,Zarbah,Zarbah,439,28,Female,Head of Family,Primary,IDPs,7,0,6,1,6,1,7,2,6,4
+FA440,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,440,75,Female,Head of Family,Uneducated,IDPs,8,4,8,7,3,8,4,0,5,6
+FA441,Aleppo,Jebel Saman,Zarbah,Zarbah,441,20,Female,Head of Family,Primary,IDPs,3,2,3,2,3,7,1,8,7,5
+FA442,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,442,56,Male,Head of Family,Primary,IDPs,7,5,1,0,6,1,5,8,1,8
+FA443,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,443,65,Female,Head of Family,Uneducated,IDPs,0,2,1,5,4,1,4,8,5,2
+FA444,Aleppo,Jebel Saman,Zarbah,Zarbah,444,34,Male,Head of Family,Preparatory,IDPs,0,8,2,3,4,8,0,8,5,4
+FA445,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,445,54,Male,Head of Family,Uneducated,IDPs,7,0,6,8,5,1,2,6,5,0
+FA446,Idleb,Harim,Dana,Atma,446,10,Female,Member of Family,Primary,IDPs,2,7,2,1,2,5,0,1,8,5
+FA447,Aleppo,Jebel Saman,Zarbah,Zarbah,447,22,Male,Head of Family,Primary,IDPs,6,1,7,2,0,4,5,3,5,5
+FA448,Aleppo,Jebel Saman,Zarbah,Zarbah,448,38,Male,Head of Family,Primary,IDPs,0,3,5,5,8,6,3,1,1,2
+FA449,Aleppo,Jebel Saman,Zarbah,Zarbah,449,34,Male,Head of Family,Primary,IDPs,1,8,2,1,0,6,5,4,8,7
+FA450,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,450,25,Female,Head of Family,Primary,IDPs,2,2,3,3,8,2,1,3,3,6
+FA451,Idleb,Harim,Dana,Atma,451,8,Male,Member of Family,Primary,IDPs,6,4,2,3,1,8,8,5,7,7
+FA452,Aleppo,Jebel Saman,Zarbah,Zarbah,452,32,Female,Head of Family,Primary,IDPs,6,2,2,1,0,5,7,2,1,1
+FA453,Aleppo,Jebel Saman,Zarbah,Zarbah,453,65,Male,Head of Family,Uneducated,IDPs,8,5,6,5,7,8,5,1,8,8
+FA454,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,454,27,Male,Head of Family,Preparatory,IDPs,8,5,5,4,4,6,2,7,4,6
+FA455,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,455,34,Female,Head of Family,Primary,IDPs,7,0,2,1,4,6,7,7,4,0
+FA456,Aleppo,Jebel Saman,Zarbah,Zarbah,456,44,Male,Head of Family,Preparatory,IDPs,1,1,3,1,4,7,7,2,1,7
+FA457,Aleppo,Jebel Saman,Zarbah,Zarbah,457,24,Male,Head of Family,Primary,IDPs,7,2,2,5,1,1,6,2,7,0
+FA458,Aleppo,Jebel Saman,Zarbah,Zarbah,458,24,Female,Head of Family,Primary,IDPs,0,3,4,0,0,0,6,2,3,8
+FA459,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,459,34,Male,Head of Family,Primary,IDPs,4,3,0,2,7,0,5,8,4,0
+FA460,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,460,21,Male,Head of Family,Primary,IDPs,3,2,1,0,3,3,0,0,3,6
+FA461,Aleppo,Jebel Saman,Zarbah,Zarbah,461,30,Male,Head of Family,Preparatory,IDPs,6,1,4,6,8,6,0,5,5,5
+FA462,Aleppo,Jebel Saman,Zarbah,Zarbah,462,50,Male,Head of Family,Primary,IDPs,5,4,3,3,5,8,0,1,3,1
+FA463,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,463,31,Male,Head of Family,Primary,IDPs,3,6,4,5,1,3,6,5,3,0
+FA464,Aleppo,Jebel Saman,Zarbah,Zarbah,464,28,Female,Head of Family,Primary,IDPs,5,5,4,1,4,4,4,0,2,0
+FA465,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,465,22,Male,Head of Family,Primary,IDPs,4,6,3,6,7,0,7,3,5,3
+FA466,Idleb,Harim,Dana,Atma,466,10,Female,Member of Family,Primary,IDPs,1,3,7,4,1,3,7,5,7,8
+FA467,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,467,35,Female,Head of Family,Primary,IDPs,1,3,1,8,1,2,7,6,2,2
+FA468,Aleppo,Jebel Saman,Zarbah,Zarbah,468,68,Female,Head of Family,Uneducated,IDPs,8,3,2,1,2,2,0,2,0,1
+FA469,Aleppo,Jebel Saman,Zarbah,Zarbah,469,23,Male,Head of Family,Primary,IDPs,2,3,6,5,1,8,7,3,6,4
+FA470,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,470,34,Female,Head of Family,Primary,IDPs,3,1,5,6,2,1,5,1,3,8
+FA471,Aleppo,Jebel Saman,Zarbah,Zarbah,471,32,Male,Head of Family,Preparatory,IDPs,1,8,0,8,4,1,3,5,8,5
+FA472,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,472,25,Female,Head of Family,Primary,IDPs,2,8,4,2,8,6,2,2,7,7
+FA473,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,473,38,Female,Head of Family,Primary,IDPs,8,6,2,8,2,2,8,4,1,6
+FA474,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,474,43,Male,Head of Family,Preparatory,IDPs,6,4,8,6,5,0,0,7,7,0
+FA475,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,475,24,Female,Head of Family,Primary,IDPs,4,8,3,2,0,0,8,4,6,8
+FA476,Aleppo,Jebel Saman,Zarbah,Zarbah,476,69,Male,Head of Family,Uneducated,IDPs,7,1,1,3,2,6,4,6,0,6
+FA477,Idleb,Harim,Dana,Atma,477,9,Female,Member of Family,Primary,IDPs,8,5,5,6,2,0,8,7,0,0
+FA478,Aleppo,Jebel Saman,Zarbah,Zarbah,478,38,Male,Head of Family,Preparatory,IDPs,6,8,0,8,5,7,8,3,5,8
+FA479,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,479,48,Male,Head of Family,Uneducated,IDPs,5,4,0,8,0,4,8,2,5,2
+FA480,Aleppo,Jebel Saman,Zarbah,Zarbah,480,46,Male,Head of Family,Preparatory,IDPs,2,1,0,6,2,2,3,6,4,1
+FA481,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,481,48,Female,Head of Family,Primary,IDPs,1,5,0,4,8,4,6,7,4,1
+FA482,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,482,40,Female,Head of Family,Primary,IDPs,4,7,6,1,7,8,4,0,6,6
+FA483,Aleppo,Jebel Saman,Zarbah,Zarbah,483,25,Male,Head of Family,Preparatory,IDPs,1,7,2,0,7,0,8,6,4,2
+FA484,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,484,33,Female,Head of Family,Primary,IDPs,4,4,1,8,7,1,5,8,8,6
+FA485,Aleppo,Jebel Saman,Zarbah,Zarbah,485,32,Male,Head of Family,Preparatory,IDPs,0,4,6,2,4,4,1,0,3,7
+FA486,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,486,67,Male,Head of Family,Primary,IDPs,2,7,3,2,8,7,5,0,0,5
+FA487,Aleppo,Jebel Saman,Zarbah,Zarbah,487,44,Male,Head of Family,Preparatory,IDPs,7,3,4,8,2,0,1,6,4,3
+FA488,Aleppo,Jebel Saman,Zarbah,Barqum,488,27,Male,Head of Family,Preparatory,IDPs,4,0,5,1,8,7,7,1,8,1
+FA489,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,489,45,Male,Head of Family,Primary,IDPs,6,5,3,1,0,0,8,7,7,0
+FA490,Aleppo,Jebel Saman,Zarbah,Barqum,490,41,Female,Head of Family,Uneducated,IDPs,2,7,7,7,8,1,5,2,7,8
+FA491,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,491,49,Female,Head of Family,Primary,IDPs,7,6,5,2,4,1,4,2,1,2
+FA492,Aleppo,Jebel Saman,Zarbah,Barqum,492,32,Male,Head of Family,Preparatory,IDPs,7,8,5,0,3,0,2,7,2,4
+FA493,Idleb,Harim,Dana,Atma,493,9,Female,Member of Family,Primary,IDPs,6,8,7,5,0,6,7,5,6,5
+FA494,Aleppo,Jebel Saman,Zarbah,Barqum,494,56,Male,Head of Family,Primary,IDPs,8,3,2,4,2,6,7,2,7,3
+FA495,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,495,36,Female,Head of Family,Primary,IDPs,7,0,0,8,7,5,3,3,1,1
+FA496,Aleppo,Jebel Saman,Zarbah,Barqum,496,24,Male,Head of Family,Preparatory,IDPs,6,8,4,0,4,4,2,3,5,0
+FA497,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,497,47,Female,Head of Family,Uneducated,IDPs,2,4,6,3,2,0,2,4,1,0
+FA498,Aleppo,Jebel Saman,Zarbah,Barqum,498,40,Female,Head of Family,Uneducated,IDPs,1,6,1,6,6,0,4,8,5,2
+FA499,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,499,22,Male,Head of Family,Primary,IDPs,1,0,8,2,7,7,0,3,2,6
+FA500,Aleppo,Jebel Saman,Zarbah,Barqum,500,27,Male,Head of Family,Preparatory,IDPs,5,5,6,4,6,3,2,1,8,4
+FA501,Aleppo,Jebel Saman,Zarbah,Barqum,501,50,Male,Head of Family,Preparatory,IDPs,0,2,3,6,1,3,8,4,3,8
+FA502,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,502,30,Male,Head of Family,Preparatory,IDPs,0,2,0,7,0,4,4,1,4,4
+FA503,Aleppo,Jebel Saman,Zarbah,Barqum,503,29,Male,Head of Family,Preparatory,IDPs,0,5,4,8,1,6,7,7,4,4
+FA504,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,504,34,Female,Head of Family,Primary,IDPs,4,8,4,4,7,0,7,3,7,8
+FA505,Aleppo,Jebel Saman,Zarbah,Barqum,505,44,Male,Head of Family,Primary,IDPs,6,8,8,7,2,2,5,4,2,2
+FA506,Idleb,Harim,Dana,Atma,506,7,Female,Member of Family,Primary,IDPs,4,7,1,0,3,2,8,6,0,0
+FA507,Aleppo,Jebel Saman,Zarbah,Barqum,507,66,Male,Head of Family,Uneducated,IDPs,7,6,1,0,5,1,1,2,4,2
+FA508,Aleppo,Jebel Saman,Zarbah,Barqum,508,30,Male,Head of Family,Preparatory,IDPs,6,4,1,8,2,7,5,5,5,1
+FA509,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,509,32,Female,Head of Family,Primary,IDPs,6,6,5,0,0,2,0,4,7,6
+FA510,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,510,30,Female,Head of Family,Primary,IDPs,5,2,1,6,1,0,6,3,0,4
+FA511,Aleppo,Jebel Saman,Zarbah,Barqum,511,65,Male,Head of Family,Uneducated,IDPs,7,0,5,2,7,0,5,4,7,8
+FA512,Aleppo,Jebel Saman,Zarbah,Barqum,512,26,Male,Head of Family,Preparatory,IDPs,2,4,3,5,6,7,5,8,5,5
+FA513,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,513,30,Male,Head of Family,Preparatory,IDPs,7,2,5,0,5,0,5,0,5,3
+FA514,Idleb,Harim,Dana,Atma,514,7,Female,Member of Family,Primary,IDPs,3,6,1,5,4,6,2,6,1,8
+FA515,Aleppo,Jebel Saman,Zarbah,Barqum,515,51,Male,Head of Family,Primary,IDPs,0,2,8,4,3,4,7,5,6,1
+FA516,Aleppo,Jebel Saman,Zarbah,Barqum,516,29,Male,Head of Family,Preparatory,IDPs,6,7,0,8,2,2,8,7,7,2
+FA517,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,517,33,Male,Head of Family,Primary,IDPs,2,2,0,3,1,0,2,2,5,1
+FA518,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,518,50,Female,Head of Family,Uneducated,IDPs,2,2,2,2,1,1,5,7,0,4
+FA519,Aleppo,Jebel Saman,Zarbah,Barqum,519,60,Female,Head of Family,Uneducated,IDPs,6,5,7,3,4,8,7,7,5,1
+FA520,Aleppo,Jebel Saman,Zarbah,Barqum,520,31,Male,Head of Family,Preparatory,IDPs,2,5,3,1,4,4,6,0,7,8
+FA521,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,521,30,Male,Head of Family,Preparatory,IDPs,0,6,4,6,5,4,3,5,5,5
+FA522,Aleppo,Jebel Saman,Zarbah,Barqum,522,80,Male,Head of Family,Uneducated,IDPs,4,1,2,6,5,5,3,1,5,8
+FA523,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,523,36,Female,Head of Family,Primary,IDPs,8,3,8,6,2,3,5,1,6,7
+FA524,Aleppo,Jebel Saman,Zarbah,Barqum,524,55,Male,Head of Family,Primary,IDPs,4,3,2,4,5,7,1,3,7,5
+FA525,Aleppo,Jebel Saman,Zarbah,Barqum,525,75,Male,Head of Family,Uneducated,IDPs,7,8,2,0,7,5,1,8,3,2
+FA526,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,526,38,Male,Head of Family,Primary,IDPs,1,2,0,2,0,5,2,6,3,3
+FA527,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,527,43,Female,Head of Family,Uneducated,IDPs,8,6,3,0,0,6,8,8,8,5
+FA528,Aleppo,Jebel Saman,Zarbah,Barqum,528,38,Male,Head of Family,Primary,IDPs,7,3,4,2,8,7,4,4,1,0
+FA529,Aleppo,Jebel Saman,Zarbah,Barqum,529,36,Female,Head of Family,Primary,IDPs,4,7,1,3,3,1,2,3,1,4
+FA530,Aleppo,Jebel Saman,Zarbah,Barqum,530,48,Female,Head of Family,Primary,IDPs,4,0,3,4,6,2,3,0,3,7
+FA531,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,531,32,Female,Head of Family,Preparatory,IDPs,2,2,8,2,4,7,2,2,4,2
+FA532,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,532,41,Male,Head of Family,Primary,IDPs,7,0,3,3,7,2,1,8,4,6
+FA533,Aleppo,Jebel Saman,Zarbah,Barqum,533,54,Female,Head of Family,Uneducated,IDPs,8,8,8,4,7,7,7,5,3,5
+FA534,Aleppo,Jebel Saman,Zarbah,Barqum,534,29,Male,Head of Family,Primary,IDPs,6,6,1,2,5,4,0,4,1,3
+FA535,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,535,37,Female,Head of Family,Uneducated,IDPs,3,7,5,1,7,1,7,5,1,5
+FA536,Aleppo,Jebel Saman,Zarbah,Barqum,536,47,Male,Head of Family,Primary,IDPs,4,3,7,8,5,2,3,0,2,1
+FA537,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,537,55,Female,Head of Family,Uneducated,IDPs,5,6,5,5,2,6,8,5,4,1
+FA538,Aleppo,Jebel Saman,Zarbah,Barqum,538,20,Male,Head of Family,Primary,IDPs,1,4,0,7,5,0,1,1,7,3
+FA539,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,539,59,Male,Head of Family,Primary,IDPs,8,6,5,1,5,5,2,0,3,3
+FA540,Idleb,Harim,Dana,Atma,540,7,Female,Member of Family,Primary,IDPs,8,1,2,1,0,6,5,1,7,5
+FA541,Aleppo,Jebel Saman,Zarbah,Barqum,541,46,Male,Head of Family,Primary,IDPs,7,8,1,4,6,7,7,1,5,0
+FA542,Idleb,Harim,Dana,Atma,542,7,Male,Member of Family,Primary,IDPs,6,1,4,2,3,2,8,4,0,0
+FA543,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,543,59,Male,Head of Family,Primary,IDPs,7,4,0,2,3,3,3,8,1,0
+FA544,Aleppo,Jebel Saman,Hadher,Iss,544,41,Male,Head of Family,Primary,IDPs,8,7,4,7,6,1,0,7,2,0
+FA545,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,545,54,Male,Head of Family,Uneducated,IDPs,7,4,8,0,1,3,5,5,0,5
+FA546,Idleb,Harim,Dana,Atma,546,8,Female,Member of Family,Primary,IDPs,5,6,0,5,5,3,1,2,8,5
+FA547,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,547,29,Female,Head of Family,Primary,IDPs,3,7,4,5,3,8,7,4,7,6
+FA548,Aleppo,Jebel Saman,Hadher,Iss,548,37,Male,Head of Family,Primary,IDPs,3,1,1,7,2,2,7,5,0,4
+FA549,Idleb,Harim,Dana,Atma,549,7,Male,Member of Family,Primary,IDPs,6,5,3,5,1,0,8,1,3,8
+FA550,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,550,36,Male,Head of Family,Primary,IDPs,1,0,8,0,4,1,8,8,4,4
+FA551,Aleppo,Jebel Saman,Hadher,Iss,551,69,Male,Head of Family,Uneducated,IDPs,0,7,2,6,3,7,6,3,6,3
+FA552,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,552,45,Male,Head of Family,Primary,IDPs,4,3,7,0,2,6,8,5,5,1
+FA553,Idleb,Harim,Dana,Atma,553,8,Female,Member of Family,Primary,IDPs,7,4,4,6,3,8,1,0,1,8
+FA554,Aleppo,Jebel Saman,Hadher,Iss,554,58,Male,Head of Family,Primary,IDPs,3,4,4,8,3,6,2,4,2,5
+FA555,Aleppo,Jebel Saman,Hadher,Iss,555,53,Male,Head of Family,Primary,IDPs,3,0,0,7,3,2,6,1,6,5
+FA556,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,556,38,Male,Head of Family,Preparatory,IDPs,5,0,2,7,3,0,8,8,4,5
+FA557,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,557,31,Female,Head of Family,Preparatory,IDPs,8,3,8,8,1,7,1,3,1,4
+FA558,Aleppo,Jebel Saman,Hadher,Iss,558,36,Male,Head of Family,Primary,IDPs,5,2,4,2,1,0,5,2,1,6
+FA559,Aleppo,Jebel Saman,Hadher,Iss,559,48,Male,Head of Family,Primary,IDPs,6,6,1,5,8,6,2,8,2,6
+FA560,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,560,36,Male,Head of Family,Preparatory,IDPs,8,6,8,4,2,5,7,4,4,6
+FA561,Idleb,Harim,Dana,Atma,561,7,Female,Member of Family,Primary,IDPs,2,4,6,4,3,1,8,4,4,4
+FA562,Aleppo,Jebel Saman,Hadher,Iss,562,45,Male,Head of Family,Preparatory,IDPs,1,2,4,0,7,6,4,0,1,6
+FA563,Aleppo,Jebel Saman,Hadher,Iss,563,46,Female,Head of Family,Primary,IDPs,2,5,0,2,0,1,4,3,2,8
+FA564,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,564,67,Male,Head of Family,Uneducated,IDPs,5,2,3,6,5,1,8,4,8,6
+FA565,Aleppo,Jebel Saman,Hadher,Iss,565,29,Male,Head of Family,Primary,IDPs,3,2,3,0,0,3,4,1,2,8
+FA566,Aleppo,Jebel Saman,Hadher,Iss,566,33,Male,Head of Family,Primary,IDPs,0,8,5,2,5,1,6,2,4,1
+FA567,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,567,31,Male,Head of Family,Primary,IDPs,0,1,6,2,0,2,0,0,6,6
+FA568,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,568,42,Male,Head of Family,Uneducated,IDPs,1,5,0,3,8,1,2,4,2,3
+FA569,Aleppo,Jebel Saman,Hadher,Iss,569,33,Male,Head of Family,Primary,IDPs,0,8,2,8,4,8,7,7,7,4
+FA570,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,570,40,Female,Head of Family,Primary,IDPs,4,1,0,1,7,6,6,1,6,5
+FA571,Idleb,Harim,Dana,Atma,571,6,Female,Member of Family,Primary,IDPs,6,1,3,5,8,7,3,5,2,2
+FA572,Aleppo,Jebel Saman,Hadher,Iss,572,46,Male,Head of Family,Primary,IDPs,6,8,8,0,6,7,2,4,2,4
+FA573,Idleb,Harim,Dana,Atma,573,7,Male,Member of Family,Primary,IDPs,3,8,8,3,7,4,6,0,0,2
+FA574,Idleb,Harim,Dana,Atma,574,9,Male,Member of Family,Primary,IDPs,0,7,1,6,1,1,7,0,7,2
+FA575,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,575,26,Male,Head of Family,Preparatory,IDPs,8,5,0,1,4,8,7,3,5,6
+FA576,Idleb,Harim,Dana,Atma,576,7,Male,Member of Family,Primary,IDPs,6,0,6,0,0,8,0,7,8,8
+FA577,Aleppo,Jebel Saman,Hadher,Iss,577,33,Male,Head of Family,Primary,IDPs,0,6,7,5,0,2,4,7,5,7
+FA578,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,578,28,Female,Head of Family,Primary,IDPs,5,1,0,0,2,7,1,7,5,5
+FA579,Idleb,Harim,Dana,Atma,579,7,Female,Member of Family,Primary,IDPs,4,8,5,2,8,7,5,5,0,1
+FA580,Aleppo,Jebel Saman,Hadher,Iss,580,38,Male,Head of Family,Preparatory,IDPs,0,8,4,3,3,2,2,8,0,6
+FA581,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,581,21,Male,Head of Family,Primary,IDPs,3,1,5,3,3,5,1,3,7,8
+FA582,Idleb,Harim,Dana,Atma,582,7,Male,Member of Family,Primary,IDPs,0,1,6,6,0,7,1,0,3,8
+FA583,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,583,42,Male,Head of Family,Uneducated,IDPs,6,1,1,5,3,6,4,6,8,4
+FA584,Aleppo,Jebel Saman,Hadher,Iss,584,44,Male,Head of Family,Primary,IDPs,3,6,6,1,3,2,7,2,5,0
+FA585,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,585,45,Female,Head of Family,Uneducated,IDPs,3,7,6,2,2,3,6,1,6,0
+FA586,Idleb,Harim,Dana,Atma,586,8,Female,Member of Family,Primary,IDPs,4,6,5,7,5,8,6,1,2,7
+FA587,Aleppo,Jebel Saman,Hadher,Iss,587,19,Female,Head of Family,Preparatory,IDPs,5,1,5,6,0,0,0,3,5,8
+FA588,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,588,53,Male,Head of Family,Primary,IDPs,1,4,8,6,6,5,0,5,7,2
+FA589,Aleppo,Jebel Saman,Hadher,Iss,589,42,Male,Head of Family,Primary,IDPs,3,0,2,8,8,8,7,5,0,5
+FA590,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,590,21,Male,Head of Family,Preparatory,IDPs,4,4,7,0,3,0,6,5,3,4
+FA591,Idleb,Harim,Dana,Atma,591,6,Male,Member of Family,Primary,IDPs,7,2,3,7,2,6,2,5,7,0
+FA592,Aleppo,Jebel Saman,Hadher,Iss,592,50,Male,Head of Family,Primary,IDPs,6,2,1,7,7,5,3,3,7,3
+FA593,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,593,25,Female,Head of Family,Primary,IDPs,1,3,1,3,4,3,3,5,3,3
+FA594,Idleb,Harim,Dana,Atma,594,8,Female,Member of Family,Primary,IDPs,8,7,1,2,4,4,1,1,3,4
+FA595,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,595,51,Male,Head of Family,Preparatory,IDPs,2,4,5,6,1,3,1,1,1,8
+FA596,Idleb,Harim,Dana,Atma,596,7,Female,Member of Family,Primary,IDPs,5,7,1,7,4,7,2,7,0,2
+FA597,Aleppo,Jebel Saman,Hadher,Iss,597,30,Female,Head of Family,Primary,IDPs,0,7,2,4,8,4,5,2,3,2
+FA598,Aleppo,Jebel Saman,Hadher,Iss,598,29,Male,Head of Family,Preparatory,IDPs,0,3,7,2,4,2,0,0,0,5
+FA599,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,599,46,Female,Head of Family,Uneducated,IDPs,0,5,3,6,7,6,1,5,8,4
+FA600,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,600,20,Male,Head of Family,Preparatory,IDPs,8,4,2,6,8,7,5,3,7,3
+FA601,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,601,34,Female,Head of Family,Uneducated,IDPs,4,0,5,1,2,5,3,2,7,7
+FA602,Aleppo,Jebel Saman,Hadher,Iss,602,59,Male,Head of Family,Primary,IDPs,5,6,3,2,5,2,7,2,5,2
+FA603,Aleppo,Jarablus,Jarablus,Jarablus,603,43,Male,Head of Family,Preparatory,IDPs,2,5,7,3,8,2,7,2,3,3
+FA604,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,604,37,Female,Head of Family,Preparatory,IDPs,1,3,4,8,7,5,0,2,4,3
+FA605,Aleppo,Jebel Saman,Hadher,Iss,605,33,Male,Head of Family,Preparatory,IDPs,2,5,3,3,8,1,8,2,5,7
+FA606,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,606,36,Male,Head of Family,Primary,IDPs,2,5,8,4,1,5,8,1,6,8
+FA607,Aleppo,Jebel Saman,Hadher,Iss,607,27,Male,Head of Family,Preparatory,IDPs,0,1,1,8,5,7,7,8,3,7
+FA608,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,608,37,Female,Head of Family,Primary,IDPs,8,7,1,6,7,4,5,3,0,0
+FA609,Aleppo,Jebel Saman,Hadher,Iss,609,69,Male,Head of Family,Primary,IDPs,5,3,5,0,2,8,6,5,1,0
+FA610,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,610,52,Male,Head of Family,Preparatory,IDPs,1,7,2,5,4,5,3,0,5,7
+FA611,Aleppo,Jebel Saman,Hadher,Iss,611,59,Female,Head of Family,Primary,IDPs,3,1,6,2,1,1,8,2,0,4
+FA612,Aleppo,Jebel Saman,Hadher,Iss,612,37,Male,Head of Family,Primary,IDPs,8,5,5,8,7,1,2,2,3,3
+FA613,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,613,60,Female,Head of Family,Uneducated,IDPs,5,1,2,5,7,6,8,7,1,3
+FA614,Aleppo,Jebel Saman,Hadher,Iss,614,22,Male,Head of Family,Primary,IDPs,5,8,2,0,1,1,2,5,8,5
+FA615,Idleb,Idleb,Maaret Tamsrin,Maaret Elekhwan,615,30,Female,Head of Family,Uneducated,IDPs,6,3,8,6,6,3,1,7,1,8
